@@ -1,0 +1,131 @@
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #444;
+    background-color: #f9f9f9;
+    line-height: 1.6;
+}
+
+/* Typography Khusus */
+h1, h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #b76e79; /* Warna Rose Gold */
+}
+
+h1 { font-size: 3.5rem; margin-bottom: 10px; }
+h2 { font-size: 2.5rem; margin-bottom: 30px; text-align: center; }
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://source.unsplash.com/1600x900/?wedding,flower');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 { color: white; }
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #b76e79;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover { background-color: #a05d66; }
+
+/* Section Umum */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* Mempelai */
+.couple-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #b76e79;
+    margin-bottom: 10px;
+}
+
+.heart {
+    font-size: 2rem;
+    color: #b76e79;
+}
+
+/* Countdown & Acara */
+.dark-bg {
+    background-color: #b76e79;
+    color: white;
+}
+
+.dark-bg h2 { color: white; }
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.time-box {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 8px;
+    min-width: 70px;
+}
+
+.time-box span {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.event-details {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    color: #444;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    font-size: 0.8rem;
+}
